@@ -1,0 +1,51 @@
+{
+  "id": "uganda-gold-market",
+  "type": "academic",
+  "title": {
+    "fr": "La structure du marché de l'or en Ouganda",
+    "en": "The structure of the gold market in Uganda"
+  },
+  "summary": {
+    "fr": "Analyse de la filière aurifère ougandaise avec les modèles de concurrence imparfaite.",
+    "en": "Analysis of Uganda's gold value chain with models of imperfect competition."
+  },
+  "description": {
+    "fr": [
+      "Comment le pouvoir de marché se répartit-il dans la filière aurifère de l'Ouganda ? L'étude mobilise les outils de l'économie industrielle, en particulier les modèles de concurrence imparfaite.",
+      "Elle décrit une forte dissymétrie : une extraction artisanale très atomisée, proche de la concurrence parfaite, face à un raffinage en oligopole concentré qui exerce aussi un pouvoir d'achat de type oligopsone et capte la rente. Elle en tire des recommandations institutionnelles et industrielles."
+    ],
+    "en": [
+      "How is market power distributed along Uganda's gold value chain? The study uses the tools of industrial economics, in particular models of imperfect competition.",
+      "It describes a strong asymmetry: highly fragmented artisanal mining, close to perfect competition, facing a concentrated refining oligopoly that also holds oligopsony power and captures the rent. It draws institutional and industrial recommendations."
+    ]
+  },
+  "methods": [
+    "Industrial organisation",
+    "Imperfect competition"
+  ],
+  "tools": [
+    "LaTeX"
+  ],
+  "date": "2025",
+  "authors": [
+    "YOUMBI BILLONG Joël"
+  ],
+  "role": {
+    "fr": "Version remaniée par l'auteur d'un travail académique collectif.",
+    "en": "Revised by the author from a collective academic project."
+  },
+  "languages": {
+    "report": [
+      "fr"
+    ],
+    "app": []
+  },
+  "links": {
+    "repo": "https://github.com/youms77/uganda-gold-market",
+    "demo": null,
+    "report_fr": "https://github.com/youms77/uganda-gold-market/blob/main/Rapport_final_FR.pdf",
+    "report_en": null
+  },
+  "cover": null,
+  "status": "finished"
+}
