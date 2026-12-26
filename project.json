@@ -2,42 +2,33 @@
   "id": "uganda-gold-market",
   "type": "academic",
   "title": {
-    "fr": "La structure du marché de l'or en Ouganda",
+    "fr": "Structure du marché de l'or en Ouganda",
     "en": "The structure of the gold market in Uganda"
   },
   "summary": {
-    "fr": "Analyse de la filière aurifère ougandaise avec les modèles de concurrence imparfaite.",
+    "fr": "Une extraction artisanale atomisée fait face à un raffinage concentré, qui capte la plus grande part de la rente.",
     "en": "Analysis of Uganda's gold value chain with models of imperfect competition."
   },
   "description": {
     "fr": [
-      "Comment le pouvoir de marché se répartit-il dans la filière aurifère de l'Ouganda ? L'étude mobilise les outils de l'économie industrielle, en particulier les modèles de concurrence imparfaite.",
-      "Elle décrit une forte dissymétrie : une extraction artisanale très atomisée, proche de la concurrence parfaite, face à un raffinage en oligopole concentré qui exerce aussi un pouvoir d'achat de type oligopsone et capte la rente. Elle en tire des recommandations institutionnelles et industrielles."
+      "Cette étude analyse la filière aurifère de l'Ouganda à l'aide des modèles de concurrence imparfaite de l'économie industrielle.",
+      "La filière est fortement dissymétrique. En amont, les mineurs artisanaux, nombreux et substituables, sont preneurs de prix, une situation proche de la concurrence parfaite. En aval, les raffineries forment un oligopole concentré qui exerce aussi un pouvoir d'achat de type oligopsone et capte la rente aurifère. Le rapport en tire des recommandations institutionnelles et industrielles pour une répartition plus efficiente de la valeur."
     ],
     "en": [
       "How is market power distributed along Uganda's gold value chain? The study uses the tools of industrial economics, in particular models of imperfect competition.",
       "It describes a strong asymmetry: highly fragmented artisanal mining, close to perfect competition, facing a concentrated refining oligopoly that also holds oligopsony power and captures the rent. It draws institutional and industrial recommendations."
     ]
   },
-  "methods": [
-    "Industrial organisation",
-    "Imperfect competition"
-  ],
-  "tools": [
-    "LaTeX"
-  ],
+  "methods": ["Industrial organisation", "Imperfect competition"],
+  "tools": ["LaTeX"],
   "date": "2025",
-  "authors": [
-    "YOUMBI BILLONG Joël"
-  ],
+  "authors": ["YOUMBI BILLONG Joël"],
   "role": {
     "fr": "Version remaniée par l'auteur d'un travail académique collectif.",
     "en": "Revised by the author from a collective academic project."
   },
   "languages": {
-    "report": [
-      "fr"
-    ],
+    "report": ["fr"],
     "app": []
   },
   "links": {
